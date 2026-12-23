@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>נתוני כניסות ולחיצות</title>
+<style>
+body{margin:0;font-family:Heebo,"Segoe UI",Arial,sans-serif;background:#f6f5f2;color:#1c1917;line-height:1.5}
+main{max-width:720px;margin:0 auto;padding:18px 14px 40px}
+h1{font-size:1.4rem;margin:4px 0 14px;color:#14532d}
+h2{font-size:1.1rem;margin:22px 0 8px;color:#14532d}
+.tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.tile{background:#fff;border-radius:14px;padding:12px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.tile b{display:block;font-size:1.7rem;color:#166534}
+.tile span{font-size:.85rem;color:#57534e}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+td,th{padding:8px 12px;border-bottom:1px solid #eee;text-align:right;font-size:.95rem}
+th{background:#f0f4f1;font-weight:600}
+td.n{text-align:left;font-weight:700;width:70px}
+.msg{color:#57534e}
+</style>
+</head>
+<body>
+<main>
+<h1>נתוני כניסות ולחיצות לקטלוג</h1>
+<div id="out" class="msg">טוען...</div>
+</main>
+<script>
+var COUNTER = { projectId: '', apiKey: '' };
+var DATA = [{"id":"c1","name":"שולחנות פינג פונג","items":[{"id":"p01","name":"שולחן פינג פונג חוץ מתקפל","price":"2,400 ₪","desc":"פלטת SMC 15 מ\"מ, מתכת מגולוונת, 8 גלגלים, רשת כלולה. גודל רשמי 274×152.5 ס\"מ. אחריות 3 שנים כולל נזקי מזג אוויר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p01-1.jpg","img/p01-2.jpg"]},{"id":"p02","name":"שולחן פינג פונג חוץ מתקפל פרימיום","price":"2,600 ₪","desc":"כמו הקודם, עם רגליים עבות יותר 50×50 מ\"מ ושתי שכבות צבע נגד חלודה. אחריות 3 שנים כולל נזקי מזג אוויר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p02-1.jpg","img/p02-2.jpg"]},{"id":"p03","name":"שולחן פינג פונג חוץ קבוע","price":"2,900 ₪","desc":"פלטת SMC 15 מ\"מ, רשת מתכת קבועה, אפשר לקבע לרצפה. מתאים לחצר, למועדון או לבית ספר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p03-1.jpg","img/p03-2.jpg","img/p03-3.jpg"]},{"id":"p04","name":"שולחן פינג פונג פנים, פלטה 15 מ\"מ","price":"2,200 ₪","desc":"8 גלגלים עם מעצורים ומנגנון פילוס. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p04-1.jpg"]},{"id":"p05","name":"שולחן פינג פונג פנים, פלטה 18 מ\"מ","price":"2,400 ₪","desc":"פלטה שחורה, גלגלים 100 מ\"מ עם מעצורים ומנגנון פילוס. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p05-1.jpg","img/p05-2.jpg"]},{"id":"p06","name":"שולחן פינג פונג מקצועי, פלטה 25 מ\"מ","price":"3,200 ₪","desc":"פלטה כחולה, רגליים מגולוונות 50×50 מ\"מ, 121 ק\"ג. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p06-1.jpg","img/p06-2.jpg"]},{"id":"p07","name":"שולחן פינג פונג קטן ומתקפל","price":"1,200 ₪","desc":"210×100 ס\"מ, פלטה 15 מ\"מ. מגיע עם רשת, מחבטים וכדורים.","ship":"הובלה והרכבה: 200 ₪","img":["img/p07-1.jpg"]}]},{"id":"c2","name":"מחבטים ואביזרים לפינג פונג","items":[{"id":"p08","name":"מחבט Butterfly Ovtcharov RUBY","price":"199 ₪","desc":"גומיות באישור ITTF, ספוג 2 מ\"מ.","ship":"משלוח: 100 ₪","img":["img/p08-1.jpg"]},{"id":"p09","name":"מחבט JOOLA Team Master","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p09-1.jpg"]},{"id":"p10","name":"מחבט קרבון JOOLA","price":"300 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p10-1.jpg"]},{"id":"p11","name":"סט 2 מחבטים ו־3 כדורים","price":"150 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p11-1.jpg"]},{"id":"p12","name":"תיק 100 כדורי פינג פונג Butterfly","price":"98 ₪","desc":"100 כדורי אימון בתיק בד עם חלון רשת.","ship":"משלוח: 100 ₪","img":["img/p12-1.jpg"]},{"id":"p13","name":"רשת לשולחן פינג פונג","price":"300 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p13-1.jpg"]},{"id":"p14","name":"כיסוי לשולחן פינג פונג מתקפל","price":"150 ₪","desc":"מגן ממים, אבק ושמש. 160×150 ס\"מ.","ship":"משלוח: 100 ₪","img":["img/p14-1.jpg"]}]},{"id":"c3","name":"סנוקר וביליארד","items":[{"id":"p15","name":"שולחן סנוקר מתקפל 6 פיט","price":"1,750 ₪","desc":"נפתח לערב משחק ונסגר לפינה.","ship":"הובלה: 200 ₪","img":["img/p15-1.jpg"]},{"id":"p16","name":"שולחן סנוקר מתקפל 7 פיט","price":"2,500 ₪","desc":"נפתח לערב משחק ונסגר לפינה.","ship":"הובלה: 200 ₪","img":["img/p16-1.jpg"]},{"id":"p17","name":"שולחן סנוקר מקצועי 9 פיט","price":"10,900 ₪","desc":"3 אבני צפחה בעובי 4 ס\"מ, 285×156 ס\"מ, 525 ק\"ג. כולל 2 מקלות, כדורים, משולש, חמור וגירים.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p17-1.jpg"]},{"id":"p18","name":"שולחן ביליארד 8 פיט, עץ חום","price":"3,300 ₪","desc":"244×132 ס\"מ, לבד ירוק. כולל 2 מקלות, גירים, כדורים, משולש ומברשת.","ship":"הובלה והרכבה: 500 ₪","img":["img/p18-1.jpg"]},{"id":"p19","name":"שולחן ביליארד 8 פיט, עץ בהיר ולבד שחור","price":"3,900 ₪","desc":"244×132 ס\"מ. כולל 2 מקלות, גירים, כדורים, משולש ומברשת.","ship":"הובלה והרכבה: 500 ₪","img":["img/p19-1.jpg"]},{"id":"p20","name":"שולחן ביליארד על ציר מסתובב","price":"2,900 ₪","desc":"גוף שחור ולבד ירוק, ציר שהופך את המשטח, גלגלים ורגליות פילוס.","ship":"הובלה והרכבה: 500 ₪","img":["img/p20-1.jpg","img/p20-2.jpg","img/p20-3.jpg"]},{"id":"p21","name":"כיסוי לשולחן ביליארד","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p21-1.jpg"]}]},{"id":"c4","name":"שולחנות משחק","items":[{"id":"p22","name":"שולחן כדורגל עם משטח זכוכית","price":"2,800 ₪","desc":"גימור עץ אפור, רגלי X ממתכת.","ship":"הובלה והרכבה: 400 ₪","img":["img/p22-1.jpg"]},{"id":"p23","name":"שולחן כדורגל רגלי X","price":"2,300 ₪","desc":"גימור עץ אפור, שחקנים בשחור ולבן.","ship":"הובלה והרכבה: 400 ₪","img":["img/p23-1.jpg","img/p23-2.jpg"]},{"id":"p24","name":"שולחן הוקי אוויר 7 פיט עם לוח תוצאות","price":"3,200 ₪","desc":"לוח תוצאות אלקטרוני מעל השולחן.","ship":"הובלה והרכבה: 500 ₪","img":["img/p24-1.jpg","img/p24-2.jpg"]},{"id":"p25","name":"שולחן חוץ מקומר בסגנון טקבול","price":"8,900 ₪","desc":"משטח מתכת מקומר, לחצר, לבית ספר או למתנ\"ס.","ship":"הובלה, הרכבה וקיבוע: 500 ₪","img":["img/p25-1.jpg"]},{"id":"p26","name":"שולחן פוקר אובלי עם תאורת LED","price":"1,800 ₪","desc":"משענת יד מרופדת, מחזיקי כוסות, רגליים מתקפלות.","ship":"הובלה: 200 ₪","img":["img/p26-1.jpg","img/p26-2.jpg"]},{"id":"p27","name":"שולחן פוקר אובלי מתקפל","price":"1,200 ₪","desc":"לבד ירוק, מסגרת אלומיניום, רגליים מתקפלות.","ship":"הובלה: 200 ₪","img":["img/p27-1.jpg","img/p27-2.jpg"]},{"id":"p28","name":"כיסוי לשולחן פוקר אובלי","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p28-1.jpg"]},{"id":"p29","name":"כיסויים לשולחנות משחק","price":"200 ₪","desc":"כיסויים אפורים בכמה גדלים.","ship":"משלוח: 100 ₪","img":["img/p29-1.jpg"]},{"id":"p30","name":"מכונה לערבוב וחלוקת קלפים","price":"200 ₪","desc":"מכשיר שולחני עם צג דיגיטלי.","ship":"משלוח: 100 ₪","img":["img/p30-1.jpg"]}]},{"id":"c5","name":"חצר וילדים","items":[{"id":"p31","name":"בית עץ טבעי על עמודים, גג ירוק","price":"1,999 ₪","desc":"בסיס 187×106 ס\"מ, גובה 217 ס\"מ, מרפסת וסולם.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p31-1.jpg","img/p31-2.jpg"]},{"id":"p32","name":"בית עץ ירוק עם מגלשה","price":"2,499 ₪","desc":"כ־243×187 ס\"מ עם המגלשה, גובה 192 ס\"מ, מרפסת, סולם ומגלשה.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p32-1.jpg","img/p32-2.jpg","img/p32-3.jpg"]},{"id":"p33","name":"בית עץ בז׳ עם מרפסת ומגלשה","price":"2,899 ₪","desc":"בסיס כ־154×168 ס\"מ, מרפסת רחבה ומגלשה.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p33-1.jpg","img/p33-2.jpg"]},{"id":"p34","name":"בית עץ גדול עם נדנדות ומגלשה","price":"7,500 ₪","desc":"בית 1.5×1.5 מ׳, 2 נדנדות, קיר טיפוס, מגלשה ענקית ומטבח עץ. תו תקן אירופאי EN71.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p34-1.jpg","img/p34-2.jpg"]},{"id":"p35","name":"שולחן פיקניק עם ספסלים לילדים","price":"250 ₪","desc":"עץ אורן מלא, 79×89 ס\"מ, גובה 50 ס\"מ.","ship":"משלוח: 100 ₪","img":["img/p35-1.jpg"]},{"id":"p36","name":"שערי כדורגל מברזל, 3 מידות","price":"החל מ־450 ₪","desc":"מידה 120×80 ס\"מ: 450 ₪, זוג 830 ₪\nמידה 150×100 ס\"מ: 599 ₪, זוג 1,100 ₪\nמידה 180×120 ס\"מ: 849 ₪, זוג 1,500 ₪\n3 צבעים, הרכבה עצמית.","ship":"משלוח: 100 ₪","img":["img/p36-1.jpg","img/p36-2.jpg"]},{"id":"p37","name":"כדור כדורגל","price":"20 ₪","desc":"ירוק, כחול, צהוב או אדום.","ship":"משלוח: 100 ₪","img":["img/p37-1.jpg"]},{"id":"p38","name":"עמוד כדורסל מתכוונן עד 2.10 מ׳","price":"1,100 ₪","desc":"בסיס עם גלגלים שממלאים במים.","ship":"הובלה והרכבה: 300 ₪","img":["img/p38-1.jpg"]},{"id":"p39","name":"עמוד כדורסל מתכוונן עד 3.05 מ׳","price":"1,800 ₪","desc":"בסיס עם גלגלים שממלאים במים.","ship":"הובלה והרכבה: 400 ₪","img":["img/p39-1.jpg"]}]},{"id":"c6","name":"כושר","items":[{"id":"p40","name":"מוט אולימפי 1.80 מ׳","price":"350 ₪","desc":"13 ק\"ג, לצלחות אולימפיות.","ship":"משלוח: 100 ₪","img":["img/p40-1.jpg"]},{"id":"p41","name":"סט רצועות התנגדות 11 חלקים","price":"90 ₪","desc":"5 גומיות, ידיות, רצועות קרסול ועוגן לדלת.","ship":"משלוח: 100 ₪","img":["img/p41-1.jpg"]},{"id":"p42","name":"סט 3 רצועות בד BOOTY BUILDER","price":"80 ₪","desc":"3 רמות התנגדות, עם תיק.","ship":"משלוח: 100 ₪","img":["img/p42-1.jpg"]},{"id":"p43","name":"מדרגה אירובית","price":"270 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p43-1.jpg"]}]},{"id":"c7","name":"מוצרים נוספים","items":[{"id":"p44","name":"מכונת גלידה אמריקאית, ראש אחד","price":"4,900 ₪","desc":"מכונה עומדת, צג דיגיטלי ומגש טפטוף.","ship":"משלוח: 200 ₪","img":["img/p44-1.jpg"]}]}];
+var names = {general: 'כפתור "שאלה? דברו איתנו"'};
+DATA.forEach(function(c){ c.items.forEach(function(p){ names[p.id] = p.name; }); });
+
+function rows(list, head){
+  if(!list.length) return '<p class="msg">אין עדיין נתונים.</p>';
+  return '<table><tr><th>' + head + '</th><th></th></tr>' + list.map(function(r){
+    return '<tr><td>' + r[0] + '</td><td class="n">' + r[1] + '</td></tr>';
+  }).join('') + '</table>';
+}
+
+function show(c){
+  var get = function(k){ return c[k] || 0; };
+  var clicks = [], days = {}, srcs = [], total = 0;
+  Object.keys(c).forEach(function(k){
+    if(k.indexOf('click_') === 0){ var id = k.slice(6); clicks.push([names[id] || id, c[k]]); total += c[k]; }
+    else if(k.indexOf('day_') === 0){ var d = k.slice(4); days[d] = days[d] || [0,0]; days[d][0] = c[k]; }
+    else if(k.indexOf('clickday_') === 0){ var d2 = k.slice(9); days[d2] = days[d2] || [0,0]; days[d2][1] = c[k]; }
+    else if(k.indexOf('src_') === 0){ srcs.push([k.slice(4), c[k]]); }
+  });
+  clicks.sort(function(a,b){ return b[1]-a[1]; });
+  srcs.sort(function(a,b){ return b[1]-a[1]; });
+  var dayList = Object.keys(days).sort().reverse();
+  var visits = get('visits');
+  var html = '<div class="tiles">' +
+    '<div class="tile"><b>' + visits + '</b><span>כניסות לדף</span></div>' +
+    '<div class="tile"><b>' + total + '</b><span>לחיצות על וואטסאפ</span></div>' +
+    '<div class="tile"><b>' + (visits ? Math.round(total * 100 / visits) : 0) + '%</b><span>לחיצות מתוך כניסות</span></div></div>';
+  html += '<h2>לפי יום</h2>' + (dayList.length ? '<table><tr><th>תאריך</th><th>כניסות</th><th>לחיצות</th></tr>' +
+    dayList.map(function(d){ var p = d.split('-'); return '<tr><td>' + p[2] + '.' + p[1] + '.' + p[0] + '</td><td>' + days[d][0] + '</td><td>' + days[d][1] + '</td></tr>'; }).join('') + '</table>' : '<p class="msg">אין עדיין נתונים.</p>');
+  html += '<h2>לחיצות לפי מוצר</h2>' + rows(clicks, 'מוצר');
+  html += '<h2>מאיפה הגיעו (לפי קישורים עם ?src=)</h2>' + rows(srcs, 'מקור');
+  document.getElementById('out').innerHTML = html;
+}
+
+function load(){
+  if(!COUNTER.projectId || !COUNTER.apiKey){ document.getElementById('out').textContent = 'הספירה עוד לא מחוברת.'; return; }
+  var c = {}, url = 'https://firestore.googleapis.com/v1/projects/' + COUNTER.projectId + '/databases/(default)/documents/counters?pageSize=300&key=' + COUNTER.apiKey;
+  (function page(tok){
+    fetch(url + (tok ? '&pageToken=' + tok : '')).then(function(r){ return r.json(); }).then(function(j){
+      (j.documents || []).forEach(function(d){
+        var id = d.name.split('/').pop(); c[id] = Number(((d.fields || {}).n || {}).integerValue || 0);
+      });
+      if(j.nextPageToken) page(j.nextPageToken); else show(c);
+    }).catch(function(){ document.getElementById('out').textContent = 'לא הצלחתי לטעון את הנתונים.'; });
+  })();
+}
+load();
+</script>
+</body>
+</html>

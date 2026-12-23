@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קטלוג שולחנות משחק, פינג פונג וציוד לחצר</title>
+<meta name="description" content="שולחנות פינג פונג, סנוקר, ביליארד, כדורגל, הוקי אוויר ופוקר, בתי עץ לחצר וציוד כושר. משלוח לכל הארץ.">
+<meta property="og:title" content="קטלוג שולחנות משחק וציוד לחצר">
+<meta property="og:description" content="פינג פונג, סנוקר, ביליארד, כדורגל שולחן, בתי עץ ועוד. משלוח לכל הארץ.">
+<meta name="theme-color" content="#14532d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#14532d;--green2:#166534;--wa:#1fa855;--ink:#1c1917;--muted:#57534e;--line:#e7e5e4;--bg:#f6f5f2;--card:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:Heebo,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header.top{background:var(--green);color:#fff;padding:28px 18px 22px;text-align:center}
+header.top h1{margin:0 0 6px;font-size:1.6rem;font-weight:800;line-height:1.25}
+header.top p{margin:0 auto;max-width:560px;font-size:1rem;opacity:.92}
+.badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.badges span{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 12px;font-size:.88rem}
+nav.cats{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:10px 12px;scrollbar-width:none}
+nav.cats::-webkit-scrollbar{display:none}
+nav.cats a{flex:0 0 auto;text-decoration:none;color:var(--green);border:1px solid #bbd3c2;border-radius:999px;padding:6px 14px;font-size:.92rem;font-weight:500;white-space:nowrap}
+nav.cats a.on{background:var(--green);color:#fff;border-color:var(--green)}
+.search{max-width:1100px;margin:14px auto 0;padding:0 14px}
+.search input{width:100%;font:inherit;font-size:1rem;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+main{max-width:1100px;margin:0 auto;padding:6px 14px 110px}
+section h2{font-size:1.3rem;margin:26px 4px 12px;color:var(--green)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;flex-direction:column}
+.gal{position:relative;background:#fff;aspect-ratio:4/3}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:100%;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:center;background:#fff}
+.count{position:absolute;bottom:8px;left:8px;background:rgba(0,0,0,.55);color:#fff;font-size:.78rem;border-radius:999px;padding:2px 9px}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h3{margin:0;font-size:1.1rem;line-height:1.35}
+.price{font-size:1.35rem;font-weight:800;color:var(--green2)}
+.desc{margin:0;color:var(--muted);font-size:.95rem;white-space:pre-line}
+.ship{font-size:.88rem;color:var(--muted);background:#f3f4f1;border-radius:8px;padding:4px 10px;align-self:flex-start}
+.wa{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:1.02rem;border-radius:12px;padding:12px 14px;margin-top:10px}
+.wa:active{transform:scale(.98)}
+.wa svg{width:22px;height:22px;fill:#fff}
+.fab{position:fixed;bottom:16px;left:16px;z-index:9;display:flex;align-items:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 18px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.fab svg{width:22px;height:22px;fill:#fff}
+.empty{display:none;text-align:center;color:var(--muted);padding:30px}
+footer{text-align:center;color:var(--muted);font-size:.88rem;padding:10px 16px 30px}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>שולחנות משחק, פינג פונג וציוד לחצר</h1>
+  <p>מצאתם משהו שמתאים? לחצו על הכפתור הירוק ליד המוצר ונחזור אליכם בוואטסאפ.</p>
+  <div class="badges"><span>משלוח לכל הארץ</span><span>עלות ההובלה מופיעה ליד כל מוצר</span></div>
+</header>
+<nav class="cats" id="cats"></nav>
+<div class="search"><input id="q" type="search" placeholder="חיפוש מוצר, למשל: סנוקר" aria-label="חיפוש מוצר"></div>
+<main id="main"></main>
+<div class="empty" id="empty">לא מצאנו מוצר כזה. כתבו לנו בוואטסאפ ונבדוק בשבילכם.</div>
+<footer>המחירים לא כוללים הובלה, ובמוצרים שדורשים הרכבה גם לא הרכבה. העלות מופיעה ליד כל מוצר.</footer>
+<a class="fab" id="fab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></svg>שאלה? דברו איתנו</a>
+<script>
+// ===== settings =====
+var WA_NUMBER = '972546225021';
+// counting: fill in after the Firebase project is ready (leave empty to switch counting off)
+var COUNTER = { projectId: '', apiKey: '' };
+// =====================
+var DATA = [{"id":"c1","name":"שולחנות פינג פונג","items":[{"id":"p01","name":"שולחן פינג פונג חוץ מתקפל","price":"2,400 ₪","desc":"פלטת SMC 15 מ\"מ, מתכת מגולוונת, 8 גלגלים, רשת כלולה. גודל רשמי 274×152.5 ס\"מ. אחריות 3 שנים כולל נזקי מזג אוויר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p01-1.jpg","img/p01-2.jpg"]},{"id":"p02","name":"שולחן פינג פונג חוץ מתקפל פרימיום","price":"2,600 ₪","desc":"כמו הקודם, עם רגליים עבות יותר 50×50 מ\"מ ושתי שכבות צבע נגד חלודה. אחריות 3 שנים כולל נזקי מזג אוויר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p02-1.jpg","img/p02-2.jpg"]},{"id":"p03","name":"שולחן פינג פונג חוץ קבוע","price":"2,900 ₪","desc":"פלטת SMC 15 מ\"מ, רשת מתכת קבועה, אפשר לקבע לרצפה. מתאים לחצר, למועדון או לבית ספר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p03-1.jpg","img/p03-2.jpg","img/p03-3.jpg"]},{"id":"p04","name":"שולחן פינג פונג פנים, פלטה 15 מ\"מ","price":"2,200 ₪","desc":"8 גלגלים עם מעצורים ומנגנון פילוס. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p04-1.jpg"]},{"id":"p05","name":"שולחן פינג פונג פנים, פלטה 18 מ\"מ","price":"2,400 ₪","desc":"פלטה שחורה, גלגלים 100 מ\"מ עם מעצורים ומנגנון פילוס. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p05-1.jpg","img/p05-2.jpg"]},{"id":"p06","name":"שולחן פינג פונג מקצועי, פלטה 25 מ\"מ","price":"3,200 ₪","desc":"פלטה כחולה, רגליים מגולוונות 50×50 מ\"מ, 121 ק\"ג. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p06-1.jpg","img/p06-2.jpg"]},{"id":"p07","name":"שולחן פינג פונג קטן ומתקפל","price":"1,200 ₪","desc":"210×100 ס\"מ, פלטה 15 מ\"מ. מגיע עם רשת, מחבטים וכדורים.","ship":"הובלה והרכבה: 200 ₪","img":["img/p07-1.jpg"]}]},{"id":"c2","name":"מחבטים ואביזרים לפינג פונג","items":[{"id":"p08","name":"מחבט Butterfly Ovtcharov RUBY","price":"199 ₪","desc":"גומיות באישור ITTF, ספוג 2 מ\"מ.","ship":"משלוח: 100 ₪","img":["img/p08-1.jpg"]},{"id":"p09","name":"מחבט JOOLA Team Master","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p09-1.jpg"]},{"id":"p10","name":"מחבט קרבון JOOLA","price":"300 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p10-1.jpg"]},{"id":"p11","name":"סט 2 מחבטים ו־3 כדורים","price":"150 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p11-1.jpg"]},{"id":"p12","name":"תיק 100 כדורי פינג פונג Butterfly","price":"98 ₪","desc":"100 כדורי אימון בתיק בד עם חלון רשת.","ship":"משלוח: 100 ₪","img":["img/p12-1.jpg"]},{"id":"p13","name":"רשת לשולחן פינג פונג","price":"300 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p13-1.jpg"]},{"id":"p14","name":"כיסוי לשולחן פינג פונג מתקפל","price":"150 ₪","desc":"מגן ממים, אבק ושמש. 160×150 ס\"מ.","ship":"משלוח: 100 ₪","img":["img/p14-1.jpg"]}]},{"id":"c3","name":"סנוקר וביליארד","items":[{"id":"p15","name":"שולחן סנוקר מתקפל 6 פיט","price":"1,750 ₪","desc":"נפתח לערב משחק ונסגר לפינה.","ship":"הובלה: 200 ₪","img":["img/p15-1.jpg"]},{"id":"p16","name":"שולחן סנוקר מתקפל 7 פיט","price":"2,500 ₪","desc":"נפתח לערב משחק ונסגר לפינה.","ship":"הובלה: 200 ₪","img":["img/p16-1.jpg"]},{"id":"p17","name":"שולחן סנוקר מקצועי 9 פיט","price":"10,900 ₪","desc":"3 אבני צפחה בעובי 4 ס\"מ, 285×156 ס\"מ, 525 ק\"ג. כולל 2 מקלות, כדורים, משולש, חמור וגירים.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p17-1.jpg"]},{"id":"p18","name":"שולחן ביליארד 8 פיט, עץ חום","price":"3,300 ₪","desc":"244×132 ס\"מ, לבד ירוק. כולל 2 מקלות, גירים, כדורים, משולש ומברשת.","ship":"הובלה והרכבה: 500 ₪","img":["img/p18-1.jpg"]},{"id":"p19","name":"שולחן ביליארד 8 פיט, עץ בהיר ולבד שחור","price":"3,900 ₪","desc":"244×132 ס\"מ. כולל 2 מקלות, גירים, כדורים, משולש ומברשת.","ship":"הובלה והרכבה: 500 ₪","img":["img/p19-1.jpg"]},{"id":"p20","name":"שולחן ביליארד על ציר מסתובב","price":"2,900 ₪","desc":"גוף שחור ולבד ירוק, ציר שהופך את המשטח, גלגלים ורגליות פילוס.","ship":"הובלה והרכבה: 500 ₪","img":["img/p20-1.jpg","img/p20-2.jpg","img/p20-3.jpg"]},{"id":"p21","name":"כיסוי לשולחן ביליארד","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p21-1.jpg"]}]},{"id":"c4","name":"שולחנות משחק","items":[{"id":"p22","name":"שולחן כדורגל עם משטח זכוכית","price":"2,800 ₪","desc":"גימור עץ אפור, רגלי X ממתכת.","ship":"הובלה והרכבה: 400 ₪","img":["img/p22-1.jpg"]},{"id":"p23","name":"שולחן כדורגל רגלי X","price":"2,300 ₪","desc":"גימור עץ אפור, שחקנים בשחור ולבן.","ship":"הובלה והרכבה: 400 ₪","img":["img/p23-1.jpg","img/p23-2.jpg"]},{"id":"p24","name":"שולחן הוקי אוויר 7 פיט עם לוח תוצאות","price":"3,200 ₪","desc":"לוח תוצאות אלקטרוני מעל השולחן.","ship":"הובלה והרכבה: 500 ₪","img":["img/p24-1.jpg","img/p24-2.jpg"]},{"id":"p25","name":"שולחן חוץ מקומר בסגנון טקבול","price":"8,900 ₪","desc":"משטח מתכת מקומר, לחצר, לבית ספר או למתנ\"ס.","ship":"הובלה, הרכבה וקיבוע: 500 ₪","img":["img/p25-1.jpg"]},{"id":"p26","name":"שולחן פוקר אובלי עם תאורת LED","price":"1,800 ₪","desc":"משענת יד מרופדת, מחזיקי כוסות, רגליים מתקפלות.","ship":"הובלה: 200 ₪","img":["img/p26-1.jpg","img/p26-2.jpg"]},{"id":"p27","name":"שולחן פוקר אובלי מתקפל","price":"1,200 ₪","desc":"לבד ירוק, מסגרת אלומיניום, רגליים מתקפלות.","ship":"הובלה: 200 ₪","img":["img/p27-1.jpg","img/p27-2.jpg"]},{"id":"p28","name":"כיסוי לשולחן פוקר אובלי","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p28-1.jpg"]},{"id":"p29","name":"כיסויים לשולחנות משחק","price":"200 ₪","desc":"כיסויים אפורים בכמה גדלים.","ship":"משלוח: 100 ₪","img":["img/p29-1.jpg"]},{"id":"p30","name":"מכונה לערבוב וחלוקת קלפים","price":"200 ₪","desc":"מכשיר שולחני עם צג דיגיטלי.","ship":"משלוח: 100 ₪","img":["img/p30-1.jpg"]}]},{"id":"c5","name":"חצר וילדים","items":[{"id":"p31","name":"בית עץ טבעי על עמודים, גג ירוק","price":"1,999 ₪","desc":"בסיס 187×106 ס\"מ, גובה 217 ס\"מ, מרפסת וסולם.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p31-1.jpg","img/p31-2.jpg"]},{"id":"p32","name":"בית עץ ירוק עם מגלשה","price":"2,499 ₪","desc":"כ־243×187 ס\"מ עם המגלשה, גובה 192 ס\"מ, מרפסת, סולם ומגלשה.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p32-1.jpg","img/p32-2.jpg","img/p32-3.jpg"]},{"id":"p33","name":"בית עץ בז׳ עם מרפסת ומגלשה","price":"2,899 ₪","desc":"בסיס כ־154×168 ס\"מ, מרפסת רחבה ומגלשה.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p33-1.jpg","img/p33-2.jpg"]},{"id":"p34","name":"בית עץ גדול עם נדנדות ומגלשה","price":"7,500 ₪","desc":"בית 1.5×1.5 מ׳, 2 נדנדות, קיר טיפוס, מגלשה ענקית ומטבח עץ. תו תקן אירופאי EN71.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p34-1.jpg","img/p34-2.jpg"]},{"id":"p35","name":"שולחן פיקניק עם ספסלים לילדים","price":"250 ₪","desc":"עץ אורן מלא, 79×89 ס\"מ, גובה 50 ס\"מ.","ship":"משלוח: 100 ₪","img":["img/p35-1.jpg"]},{"id":"p36","name":"שערי כדורגל מברזל, 3 מידות","price":"החל מ־450 ₪","desc":"מידה 120×80 ס\"מ: 450 ₪, זוג 830 ₪\nמידה 150×100 ס\"מ: 599 ₪, זוג 1,100 ₪\nמידה 180×120 ס\"מ: 849 ₪, זוג 1,500 ₪\n3 צבעים, הרכבה עצמית.","ship":"משלוח: 100 ₪","img":["img/p36-1.jpg","img/p36-2.jpg"]},{"id":"p37","name":"כדור כדורגל","price":"20 ₪","desc":"ירוק, כחול, צהוב או אדום.","ship":"משלוח: 100 ₪","img":["img/p37-1.jpg"]},{"id":"p38","name":"עמוד כדורסל מתכוונן עד 2.10 מ׳","price":"1,100 ₪","desc":"בסיס עם גלגלים שממלאים במים.","ship":"הובלה והרכבה: 300 ₪","img":["img/p38-1.jpg"]},{"id":"p39","name":"עמוד כדורסל מתכוונן עד 3.05 מ׳","price":"1,800 ₪","desc":"בסיס עם גלגלים שממלאים במים.","ship":"הובלה והרכבה: 400 ₪","img":["img/p39-1.jpg"]}]},{"id":"c6","name":"כושר","items":[{"id":"p40","name":"מוט אולימפי 1.80 מ׳","price":"350 ₪","desc":"13 ק\"ג, לצלחות אולימפיות.","ship":"משלוח: 100 ₪","img":["img/p40-1.jpg"]},{"id":"p41","name":"סט רצועות התנגדות 11 חלקים","price":"90 ₪","desc":"5 גומיות, ידיות, רצועות קרסול ועוגן לדלת.","ship":"משלוח: 100 ₪","img":["img/p41-1.jpg"]},{"id":"p42","name":"סט 3 רצועות בד BOOTY BUILDER","price":"80 ₪","desc":"3 רמות התנגדות, עם תיק.","ship":"משלוח: 100 ₪","img":["img/p42-1.jpg"]},{"id":"p43","name":"מדרגה אירובית","price":"270 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p43-1.jpg"]}]},{"id":"c7","name":"מוצרים נוספים","items":[{"id":"p44","name":"מכונת גלידה אמריקאית, ראש אחד","price":"4,900 ₪","desc":"מכונה עומדת, צג דיגיטלי ומגש טפטוף.","ship":"משלוח: 200 ₪","img":["img/p44-1.jpg"]}]}];
+var WA_ICON = document.querySelector('.fab svg').outerHTML;
+
+function waLink(text){
+  return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text);
+}
+
+function count(ids){
+  if(!COUNTER.projectId || !COUNTER.apiKey) return;
+  var base = 'projects/' + COUNTER.projectId + '/databases/(default)/documents/counters/';
+  var body = {writes: ids.map(function(id){
+    return {transform:{document: base + id, fieldTransforms:[{fieldPath:'n', increment:{integerValue:'1'}}]}};
+  })};
+  try{
+    fetch('https://firestore.googleapis.com/v1/projects/' + COUNTER.projectId + '/databases/(default)/documents:commit?key=' + COUNTER.apiKey,
+      {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body), keepalive:true}).catch(function(){});
+  }catch(e){}
+}
+
+function today(){
+  var d = new Date(); var p = function(x){return (x<10?'0':'')+x};
+  return d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate());
+}
+
+function el(tag, cls, text){ var e = document.createElement(tag); if(cls) e.className = cls; if(text) e.textContent = text; return e; }
+
+var nav = document.getElementById('cats'), main = document.getElementById('main');
+DATA.forEach(function(cat){
+  var a = el('a', '', cat.name.split(' (')[0]); a.href = '#' + cat.id; nav.appendChild(a);
+  var sec = el('section'); sec.id = cat.id;
+  sec.appendChild(el('h2', '', cat.name));
+  var grid = el('div', 'grid');
+  cat.items.forEach(function(p){
+    var card = el('article', 'card'); card.dataset.q = (p.name + ' ' + p.desc + ' ' + cat.name).toLowerCase();
+    var gal = el('div', 'gal'), slides = el('div', 'slides');
+    p.img.forEach(function(src, i){
+      var im = el('img'); im.src = src; im.alt = p.name; im.loading = i ? 'lazy' : (DATA.indexOf(cat) < 1 ? 'eager' : 'lazy');
+      slides.appendChild(im);
+    });
+    gal.appendChild(slides);
+    if(p.img.length > 1){
+      var c = el('div', 'count', '1/' + p.img.length); gal.appendChild(c);
+      slides.addEventListener('scroll', function(){
+        var i = Math.round(Math.abs(slides.scrollLeft) / slides.clientWidth) + 1;
+        c.textContent = i + '/' + p.img.length;
+      }, {passive:true});
+    }
+    card.appendChild(gal);
+    var b = el('div', 'body');
+    b.appendChild(el('h3', '', p.name));
+    b.appendChild(el('div', 'price', p.price));
+    if(p.desc) b.appendChild(el('p', 'desc', p.desc));
+    if(p.ship) b.appendChild(el('div', 'ship', p.ship));
+    var wa = el('a', 'wa'); wa.target = '_blank'; wa.rel = 'noopener';
+    wa.href = waLink('היי, ראיתי את הקטלוג ואשמח לעוד פרטים על ' + p.name);
+    wa.innerHTML = WA_ICON + '<span>אשמח לפרטים בוואטסאפ</span>';
+    wa.addEventListener('click', function(){ count(['click_' + p.id, 'clickday_' + today()]); });
+    b.appendChild(wa);
+    card.appendChild(b);
+    grid.appendChild(card);
+  });
+  sec.appendChild(grid);
+  main.appendChild(sec);
+});
+
+var fab = document.getElementById('fab');
+fab.href = waLink('היי, ראיתי את הקטלוג ויש לי שאלה');
+fab.addEventListener('click', function(){ count(['click_general', 'clickday_' + today()]); });
+
+// search
+var q = document.getElementById('q'), empty = document.getElementById('empty');
+q.addEventListener('input', function(){
+  var v = q.value.trim().toLowerCase(), any = false;
+  document.querySelectorAll('section').forEach(function(sec){
+    var shown = 0;
+    sec.querySelectorAll('.card').forEach(function(c){
+      var ok = !v || c.dataset.q.indexOf(v) > -1; c.style.display = ok ? '' : 'none'; if(ok) shown++;
+    });
+    sec.style.display = shown ? '' : 'none'; if(shown) any = true;
+  });
+  empty.style.display = any ? 'none' : 'block';
+});
+
+// highlight current category
+var links = nav.querySelectorAll('a');
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(l){
+          var on = l.getAttribute('href') === '#' + e.target.id; l.classList.toggle('on', on);
+          if(on) l.scrollIntoView({block:'nearest', inline:'center'});
+        });
+      }
+    });
+  }, {rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('section').forEach(function(s){ io.observe(s); });
+}
+
+// one visit per browser session; ?src=xxx tells where the visitor came from
+try{
+  if(!sessionStorage.getItem('v')){
+    sessionStorage.setItem('v', '1');
+    var ids = ['visits', 'day_' + today()];
+    var src = (new URLSearchParams(location.search).get('src') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30);
+    if(src) ids.push('src_' + src);
+    count(ids);
+  }
+}catch(e){}
+</script>
+</body>
+</html>
