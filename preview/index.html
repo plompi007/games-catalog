@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קטלוג שולחנות משחק, פינג פונג וציוד לחצר</title>
+<meta name="description" content="שולחנות פינג פונג, סנוקר, ביליארד, כדורגל, הוקי אוויר ופוקר, בתי עץ לחצר וציוד כושר. משלוח לכל הארץ.">
+<meta property="og:title" content="קטלוג שולחנות משחק וציוד לחצר">
+<meta property="og:description" content="פינג פונג, סנוקר, ביליארד, כדורגל שולחן, בתי עץ ועוד. משלוח לכל הארץ.">
+<meta name="theme-color" content="#123d2a">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#123d2a;--g2:#1b5e3f;--acc:#f2b63c;--wa:#1fa855;--ink:#1c1917;--mut:#5b5650;--line:#e8e4dc;--bg:#f5f2ec;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:62px}
+body{margin:0;font-family:Heebo,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;overflow-x:clip;padding-bottom:76px}
+a{color:inherit}
+.hero{background:var(--g);color:#fff;padding:22px 16px 18px}
+.hero h1{margin:0;font-size:1.7rem;line-height:1.15;font-weight:800;max-width:640px}
+.hero p{margin:8px 0 0;font-size:1rem;opacity:.92;max-width:560px}
+.trust{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:.92rem}
+.trust span::before{content:"✓";color:var(--acc);font-weight:800;margin-inline-end:5px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:14px 12px 4px;max-width:1100px;margin:0 auto}
+@media(min-width:760px){.tiles{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.tile{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:1/1;background:#ddd;text-decoration:none;color:#fff;display:block}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile b{position:absolute;inset:auto 0 0 0;padding:22px 8px 7px;font-size:.88rem;line-height:1.2;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+nav.cats{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:9px 12px;scrollbar-width:none;border-bottom:1px solid var(--line)}
+nav.cats::-webkit-scrollbar{display:none}
+nav.cats a{flex:none;text-decoration:none;color:var(--g);background:#fff;border:1px solid #cfdcd3;border-radius:999px;padding:6px 13px;font-size:.9rem;font-weight:500;white-space:nowrap}
+nav.cats a.on{background:var(--g);color:#fff;border-color:var(--g)}
+.hello{max-width:1100px;margin:10px auto 0;padding:10px 14px;background:#fff7e3;border:1px solid #f0dca8;border-radius:12px;font-size:.95rem;display:none}
+main{max-width:1100px;margin:0 auto;padding:0 12px}
+section h2{font-size:1.25rem;margin:22px 2px 10px;color:var(--g)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.card .pic{display:block;aspect-ratio:1/1;background:#fff;border:0;padding:0;cursor:pointer;position:relative}
+.card .pic img{width:100%;height:100%;object-fit:contain;display:block}
+.card .more{position:absolute;bottom:6px;left:6px;background:rgba(0,0,0,.55);color:#fff;font-size:.72rem;border-radius:999px;padding:1px 7px}
+.card .b{padding:8px 10px 10px;display:flex;flex-direction:column;gap:2px;flex:1}
+.card h3{margin:0;font-size:.95rem;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
+.price{font-size:1.15rem;font-weight:800;color:var(--g2)}
+.ship{font-size:.8rem;color:var(--mut)}
+.wa{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:6px;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;border-radius:10px;padding:9px 6px;margin-top:8px;min-height:42px}
+.wa svg{width:19px;height:19px;fill:#fff;flex:none}
+.bar{position:fixed;inset:auto 0 0 0;z-index:9;background:#fff;border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:10px}
+.bar span{flex:1;font-size:.9rem;color:var(--mut);line-height:1.25}
+.bar a{flex:none;display:flex;align-items:center;gap:7px;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:11px 16px}
+.bar svg{width:20px;height:20px;fill:#fff}
+.sheet{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center}
+.sheet.open{display:flex}
+.panel{background:#fff;width:100%;max-width:620px;max-height:92vh;overflow:auto;border-radius:18px 18px 0 0;padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+.panel .x{position:sticky;top:0;float:left;margin:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:1.4rem;cursor:pointer;z-index:2}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;background:#fff}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;width:100%;height:100%;object-fit:contain;scroll-snap-align:center}
+.dots{text-align:center;font-size:.8rem;color:var(--mut);padding-top:4px}
+.panel .in{padding:8px 16px 0}
+.panel h3{margin:4px 0 2px;font-size:1.25rem}
+.panel .price{font-size:1.45rem}
+.panel .desc{color:var(--mut);white-space:pre-line;margin:8px 0}
+.panel .ship{font-size:.92rem;background:#f3f1ec;border-radius:8px;padding:5px 10px;display:inline-block}
+.panel .wa{font-size:1.05rem;padding:13px;margin:14px 0 4px}
+.search{max-width:1100px;margin:12px auto 0;padding:0 12px}
+.search input{width:100%;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.empty{display:none;text-align:center;color:var(--mut);padding:24px}
+footer{text-align:center;color:var(--mut);font-size:.85rem;padding:20px 16px 10px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <h1>שולחנות משחק, פינג פונג וציוד לחצר</h1>
+  <p>בוחרים מוצר, לוחצים על וואטסאפ, ואנחנו חוזרים אליכם עם כל הפרטים.</p>
+  <div class="trust"><span>משלוח לכל הארץ</span><span>הובלה והרכבה עד הבית</span><span>מענה אישי בוואטסאפ</span></div>
+</header>
+<div class="tiles" id="tiles"></div>
+<div class="hello" id="hello"></div>
+<nav class="cats" id="cats"></nav>
+<div class="search"><input id="q" type="search" placeholder="חיפוש מוצר, למשל: סנוקר" aria-label="חיפוש מוצר"></div>
+<main id="main"></main>
+<div class="empty" id="empty">לא מצאנו מוצר כזה. כתבו לנו בוואטסאפ ונבדוק בשבילכם.</div>
+<footer>המחירים לא כוללים הובלה, ובמוצרים שדורשים הרכבה גם לא הרכבה. העלות מופיעה ליד כל מוצר.</footer>
+<div class="bar"><span>לא מצאתם את מה שחיפשתם? כתבו לנו ונמצא לכם.</span><a id="fab" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.6-.3z"/></svg>וואטסאפ</a></div>
+<div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
+<script>
+{
+// ===== settings =====
+var WA_NUMBER = '972546225021';
+var COUNTER = { projectId: '', apiKey: '' };
+var IMG = '../';
+// which category to show first for visitors who came from a group link
+var SRC_FIRST = { g1:'c1', g2:'c1', g3:'c3', g8:'c3', g9:'c3', g10:'c3', g4:'c5', g5:'c5', g6:'c5', g7:'c5' };
+var HELLO = {
+  c1: 'הגעתם מקבוצת הפינג פונג? שולחנות הפינג פונג מחכים לכם ראשונים.',
+  c3: 'הגעתם מקבוצת הסנוקר והביליארד? שולחנות הסנוקר והביליארד מחכים לכם ראשונים.',
+  c5: 'למשפחות: בתי העץ, שערי הכדורגל ועמודי הכדורסל מחכים לכם ראשונים.'
+};
+// category order on the page
+var ORDER = ['c1','c3','c4','c5','c2','c6','c7'];
+// photo for each category tile (product id)
+var TILE = { c1:'p01', c3:'p20', c4:'p24', c5:'p34', c2:'p08', c6:'p41' };
+// =====================
+var DATA = [{"id":"c1","name":"שולחנות פינג פונג","items":[{"id":"p01","name":"שולחן פינג פונג חוץ מתקפל","price":"2,400 ₪","desc":"פלטת SMC 15 מ\"מ, מתכת מגולוונת, 8 גלגלים, רשת כלולה. גודל רשמי 274×152.5 ס\"מ. אחריות 3 שנים כולל נזקי מזג אוויר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p01-1.jpg","img/p01-2.jpg"]},{"id":"p02","name":"שולחן פינג פונג חוץ מתקפל פרימיום","price":"2,600 ₪","desc":"כמו הקודם, עם רגליים עבות יותר 50×50 מ\"מ ושתי שכבות צבע נגד חלודה. אחריות 3 שנים כולל נזקי מזג אוויר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p02-1.jpg","img/p02-2.jpg"]},{"id":"p03","name":"שולחן פינג פונג חוץ קבוע","price":"2,900 ₪","desc":"פלטת SMC 15 מ\"מ, רשת מתכת קבועה, אפשר לקבע לרצפה. מתאים לחצר, למועדון או לבית ספר.","ship":"הובלה והרכבה: 300 ₪","img":["img/p03-1.jpg","img/p03-2.jpg","img/p03-3.jpg"]},{"id":"p04","name":"שולחן פינג פונג פנים, פלטה 15 מ\"מ","price":"2,200 ₪","desc":"8 גלגלים עם מעצורים ומנגנון פילוס. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p04-1.jpg"]},{"id":"p05","name":"שולחן פינג פונג פנים, פלטה 18 מ\"מ","price":"2,400 ₪","desc":"פלטה שחורה, גלגלים 100 מ\"מ עם מעצורים ומנגנון פילוס. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p05-1.jpg","img/p05-2.jpg"]},{"id":"p06","name":"שולחן פינג פונג מקצועי, פלטה 25 מ\"מ","price":"3,200 ₪","desc":"פלטה כחולה, רגליים מגולוונות 50×50 מ\"מ, 121 ק\"ג. גודל רשמי.","ship":"הובלה והרכבה: 300 ₪","img":["img/p06-1.jpg","img/p06-2.jpg"]},{"id":"p07","name":"שולחן פינג פונג קטן ומתקפל","price":"1,200 ₪","desc":"210×100 ס\"מ, פלטה 15 מ\"מ. מגיע עם רשת, מחבטים וכדורים.","ship":"הובלה והרכבה: 200 ₪","img":["img/p07-1.jpg"]}]},{"id":"c2","name":"מחבטים ואביזרים לפינג פונג","items":[{"id":"p08","name":"מחבט Butterfly Ovtcharov RUBY","price":"199 ₪","desc":"גומיות באישור ITTF, ספוג 2 מ\"מ.","ship":"משלוח: 100 ₪","img":["img/p08-1.jpg"]},{"id":"p09","name":"מחבט JOOLA Team Master","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p09-1.jpg"]},{"id":"p10","name":"מחבט קרבון JOOLA","price":"300 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p10-1.jpg"]},{"id":"p11","name":"סט 2 מחבטים ו־3 כדורים","price":"150 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p11-1.jpg"]},{"id":"p12","name":"תיק 100 כדורי פינג פונג Butterfly","price":"98 ₪","desc":"100 כדורי אימון בתיק בד עם חלון רשת.","ship":"משלוח: 100 ₪","img":["img/p12-1.jpg"]},{"id":"p13","name":"רשת לשולחן פינג פונג","price":"300 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p13-1.jpg"]},{"id":"p14","name":"כיסוי לשולחן פינג פונג מתקפל","price":"150 ₪","desc":"מגן ממים, אבק ושמש. 160×150 ס\"מ.","ship":"משלוח: 100 ₪","img":["img/p14-1.jpg"]}]},{"id":"c3","name":"סנוקר וביליארד","items":[{"id":"p15","name":"שולחן סנוקר מתקפל 6 פיט","price":"1,750 ₪","desc":"נפתח לערב משחק ונסגר לפינה.","ship":"הובלה: 200 ₪","img":["img/p15-1.jpg"]},{"id":"p16","name":"שולחן סנוקר מתקפל 7 פיט","price":"2,500 ₪","desc":"נפתח לערב משחק ונסגר לפינה.","ship":"הובלה: 200 ₪","img":["img/p16-1.jpg"]},{"id":"p17","name":"שולחן סנוקר מקצועי 9 פיט","price":"10,900 ₪","desc":"3 אבני צפחה בעובי 4 ס\"מ, 285×156 ס\"מ, 525 ק\"ג. כולל 2 מקלות, כדורים, משולש, חמור וגירים.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p17-1.jpg"]},{"id":"p18","name":"שולחן ביליארד 8 פיט, עץ חום","price":"3,300 ₪","desc":"244×132 ס\"מ, לבד ירוק. כולל 2 מקלות, גירים, כדורים, משולש ומברשת.","ship":"הובלה והרכבה: 500 ₪","img":["img/p18-1.jpg"]},{"id":"p19","name":"שולחן ביליארד 8 פיט, עץ בהיר ולבד שחור","price":"3,900 ₪","desc":"244×132 ס\"מ. כולל 2 מקלות, גירים, כדורים, משולש ומברשת.","ship":"הובלה והרכבה: 500 ₪","img":["img/p19-1.jpg"]},{"id":"p20","name":"שולחן ביליארד על ציר מסתובב","price":"2,900 ₪","desc":"גוף שחור ולבד ירוק, ציר שהופך את המשטח, גלגלים ורגליות פילוס.","ship":"הובלה והרכבה: 500 ₪","img":["img/p20-1.jpg","img/p20-2.jpg","img/p20-3.jpg"]},{"id":"p21","name":"כיסוי לשולחן ביליארד","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p21-1.jpg"]}]},{"id":"c4","name":"שולחנות משחק","items":[{"id":"p22","name":"שולחן כדורגל עם משטח זכוכית","price":"2,800 ₪","desc":"גימור עץ אפור, רגלי X ממתכת.","ship":"הובלה והרכבה: 400 ₪","img":["img/p22-1.jpg"]},{"id":"p23","name":"שולחן כדורגל רגלי X","price":"2,300 ₪","desc":"גימור עץ אפור, שחקנים בשחור ולבן.","ship":"הובלה והרכבה: 400 ₪","img":["img/p23-1.jpg","img/p23-2.jpg"]},{"id":"p24","name":"שולחן הוקי אוויר 7 פיט עם לוח תוצאות","price":"3,200 ₪","desc":"לוח תוצאות אלקטרוני מעל השולחן.","ship":"הובלה והרכבה: 500 ₪","img":["img/p24-1.jpg","img/p24-2.jpg"]},{"id":"p25","name":"שולחן חוץ מקומר בסגנון טקבול","price":"8,900 ₪","desc":"משטח מתכת מקומר, לחצר, לבית ספר או למתנ\"ס.","ship":"הובלה, הרכבה וקיבוע: 500 ₪","img":["img/p25-1.jpg"]},{"id":"p26","name":"שולחן פוקר אובלי עם תאורת LED","price":"1,800 ₪","desc":"משענת יד מרופדת, מחזיקי כוסות, רגליים מתקפלות.","ship":"הובלה: 200 ₪","img":["img/p26-1.jpg","img/p26-2.jpg"]},{"id":"p27","name":"שולחן פוקר אובלי מתקפל","price":"1,200 ₪","desc":"לבד ירוק, מסגרת אלומיניום, רגליים מתקפלות.","ship":"הובלה: 200 ₪","img":["img/p27-1.jpg","img/p27-2.jpg"]},{"id":"p28","name":"כיסוי לשולחן פוקר אובלי","price":"200 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p28-1.jpg"]},{"id":"p29","name":"כיסויים לשולחנות משחק","price":"200 ₪","desc":"כיסויים אפורים בכמה גדלים.","ship":"משלוח: 100 ₪","img":["img/p29-1.jpg"]},{"id":"p30","name":"מכונה לערבוב וחלוקת קלפים","price":"200 ₪","desc":"מכשיר שולחני עם צג דיגיטלי.","ship":"משלוח: 100 ₪","img":["img/p30-1.jpg"]}]},{"id":"c5","name":"חצר וילדים","items":[{"id":"p31","name":"בית עץ טבעי על עמודים, גג ירוק","price":"1,999 ₪","desc":"בסיס 187×106 ס\"מ, גובה 217 ס\"מ, מרפסת וסולם.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p31-1.jpg","img/p31-2.jpg"]},{"id":"p32","name":"בית עץ ירוק עם מגלשה","price":"2,499 ₪","desc":"כ־243×187 ס\"מ עם המגלשה, גובה 192 ס\"מ, מרפסת, סולם ומגלשה.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p32-1.jpg","img/p32-2.jpg","img/p32-3.jpg"]},{"id":"p33","name":"בית עץ בז׳ עם מרפסת ומגלשה","price":"2,899 ₪","desc":"בסיס כ־154×168 ס\"מ, מרפסת רחבה ומגלשה.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p33-1.jpg","img/p33-2.jpg"]},{"id":"p34","name":"בית עץ גדול עם נדנדות ומגלשה","price":"7,500 ₪","desc":"בית 1.5×1.5 מ׳, 2 נדנדות, קיר טיפוס, מגלשה ענקית ומטבח עץ. תו תקן אירופאי EN71.","ship":"הובלה והרכבה: 1,500 ₪","img":["img/p34-1.jpg","img/p34-2.jpg"]},{"id":"p35","name":"שולחן פיקניק עם ספסלים לילדים","price":"250 ₪","desc":"עץ אורן מלא, 79×89 ס\"מ, גובה 50 ס\"מ.","ship":"משלוח: 100 ₪","img":["img/p35-1.jpg"]},{"id":"p36","name":"שערי כדורגל מברזל, 3 מידות","price":"החל מ־450 ₪","desc":"מידה 120×80 ס\"מ: 450 ₪, זוג 830 ₪\nמידה 150×100 ס\"מ: 599 ₪, זוג 1,100 ₪\nמידה 180×120 ס\"מ: 849 ₪, זוג 1,500 ₪\n3 צבעים, הרכבה עצמית.","ship":"משלוח: 100 ₪","img":["img/p36-1.jpg","img/p36-2.jpg"]},{"id":"p37","name":"כדור כדורגל","price":"20 ₪","desc":"ירוק, כחול, צהוב או אדום.","ship":"משלוח: 100 ₪","img":["img/p37-1.jpg"]},{"id":"p38","name":"עמוד כדורסל מתכוונן עד 2.10 מ׳","price":"1,100 ₪","desc":"בסיס עם גלגלים שממלאים במים.","ship":"הובלה והרכבה: 300 ₪","img":["img/p38-1.jpg"]},{"id":"p39","name":"עמוד כדורסל מתכוונן עד 3.05 מ׳","price":"1,800 ₪","desc":"בסיס עם גלגלים שממלאים במים.","ship":"הובלה והרכבה: 400 ₪","img":["img/p39-1.jpg"]}]},{"id":"c6","name":"כושר","items":[{"id":"p40","name":"מוט אולימפי 1.80 מ׳","price":"350 ₪","desc":"13 ק\"ג, לצלחות אולימפיות.","ship":"משלוח: 100 ₪","img":["img/p40-1.jpg"]},{"id":"p41","name":"סט רצועות התנגדות 11 חלקים","price":"90 ₪","desc":"5 גומיות, ידיות, רצועות קרסול ועוגן לדלת.","ship":"משלוח: 100 ₪","img":["img/p41-1.jpg"]},{"id":"p42","name":"סט 3 רצועות בד BOOTY BUILDER","price":"80 ₪","desc":"3 רמות התנגדות, עם תיק.","ship":"משלוח: 100 ₪","img":["img/p42-1.jpg"]},{"id":"p43","name":"מדרגה אירובית","price":"270 ₪","desc":"","ship":"משלוח: 100 ₪","img":["img/p43-1.jpg"]}]},{"id":"c7","name":"מוצרים נוספים","items":[{"id":"p44","name":"מכונת גלידה אמריקאית, ראש אחד","price":"4,900 ₪","desc":"מכונה עומדת, צג דיגיטלי ומגש טפטוף.","ship":"משלוח: 200 ₪","img":["img/p44-1.jpg"]}]}];
+var WA_ICON = document.querySelector('#fab svg').outerHTML;
+var ALL = {};
+DATA.forEach(function(c){ c.items.forEach(function(p){ p.cat = c.id; ALL[p.id] = p; }); });
+
+function waLink(text){ return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text); }
+function count(ids){
+  if(!COUNTER.projectId || !COUNTER.apiKey) return;
+  var base = 'projects/' + COUNTER.projectId + '/databases/(default)/documents/counters/';
+  var body = {writes: ids.map(function(id){ return {transform:{document: base + id, fieldTransforms:[{fieldPath:'n', increment:{integerValue:'1'}}]}}; })};
+  try{ fetch('https://firestore.googleapis.com/v1/projects/' + COUNTER.projectId + '/databases/(default)/documents:commit?key=' + COUNTER.apiKey,
+    {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body), keepalive:true}).catch(function(){}); }catch(e){}
+}
+function today(){ var d = new Date(), p = function(x){ return (x < 10 ? '0' : '') + x; }; return d.getFullYear() + '-' + p(d.getMonth()+1) + '-' + p(d.getDate()); }
+function el(tag, cls, text){ var e = document.createElement(tag); if(cls) e.className = cls; if(text) e.textContent = text; return e; }
+function waBtn(p, label){
+  var a = el('a', 'wa'); a.target = '_blank'; a.rel = 'noopener';
+  a.href = waLink('היי, ראיתי את הקטלוג ואשמח לעוד פרטים על ' + p.name);
+  a.innerHTML = WA_ICON + '<span></span>'; a.querySelector('span').textContent = label;
+  a.addEventListener('click', function(){ count(['click_' + p.id, 'clickday_' + today()]); });
+  return a;
+}
+
+var params = new URLSearchParams(location.search);
+var src = (params.get('src') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 30);
+var hm = location.hash.match(/^#src-([a-z0-9]+)$/); if(hm && !src) src = hm[1];
+var first = SRC_FIRST[src];
+var order = ORDER.slice();
+if(first){ order.splice(order.indexOf(first), 1); order.unshift(first); var h = document.getElementById('hello'); h.textContent = HELLO[first]; h.style.display = 'block'; }
+var cats = order.map(function(id){ return DATA.filter(function(c){ return c.id === id; })[0]; }).filter(Boolean);
+
+// category tiles with a photo
+var tiles = document.getElementById('tiles');
+cats.slice(0, 6).forEach(function(c){
+  var a = el('a', 'tile'); a.href = '#' + c.id;
+  var im = el('img'); im.src = IMG + (ALL[TILE[c.id]] || c.items[0]).img[0]; im.alt = ''; im.loading = 'eager'; a.appendChild(im);
+  a.appendChild(el('b', '', c.name.split(' (')[0]));
+  tiles.appendChild(a);
+});
+
+var nav = document.getElementById('cats'), main = document.getElementById('main');
+cats.forEach(function(c){
+  var a = el('a', '', c.name.split(' (')[0]); a.href = '#' + c.id; nav.appendChild(a);
+  var sec = el('section'); sec.id = c.id; sec.appendChild(el('h2', '', c.name));
+  var grid = el('div', 'grid');
+  c.items.forEach(function(p){
+    var card = el('article', 'card'); card.dataset.q = (p.name + ' ' + p.desc + ' ' + c.name).toLowerCase();
+    var pic = el('button', 'pic'); pic.type = 'button'; pic.setAttribute('aria-label', 'פרטים על ' + p.name);
+    var im = el('img'); im.src = IMG + p.img[0]; im.alt = p.name; im.loading = 'lazy'; pic.appendChild(im);
+    if(p.img.length > 1) pic.appendChild(el('span', 'more', p.img.length + ' תמונות'));
+    pic.addEventListener('click', function(){ openP(p.id); });
+    card.appendChild(pic);
+    var b = el('div', 'b');
+    var h = el('h3', '', p.name); h.addEventListener('click', function(){ openP(p.id); }); b.appendChild(h);
+    b.appendChild(el('div', 'price', p.price));
+    if(p.ship) b.appendChild(el('div', 'ship', '+ ' + p.ship));
+    b.appendChild(waBtn(p, 'שאלה בוואטסאפ'));
+    card.appendChild(b); grid.appendChild(card);
+  });
+  sec.appendChild(grid); main.appendChild(sec);
+});
+
+// product sheet
+var sheet = document.getElementById('sheet'), panel = document.getElementById('panel');
+function openP(id){
+  var p = ALL[id]; if(!p) return;
+  panel.innerHTML = '';
+  var x = el('button', 'x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'סגירה'); x.addEventListener('click', closeP); panel.appendChild(x);
+  var s = el('div', 'slides');
+  p.img.forEach(function(src){ var im = el('img'); im.src = IMG + src; im.alt = p.name; s.appendChild(im); });
+  panel.appendChild(s);
+  if(p.img.length > 1){
+    var d = el('div', 'dots', '1 / ' + p.img.length + '  ·  החליקו לעוד תמונות'); panel.appendChild(d);
+    s.addEventListener('scroll', function(){ d.textContent = (Math.round(Math.abs(s.scrollLeft) / s.clientWidth) + 1) + ' / ' + p.img.length; }, {passive:true});
+  }
+  var i = el('div', 'in');
+  i.appendChild(el('h3', '', p.name)); i.appendChild(el('div', 'price', p.price));
+  if(p.desc) i.appendChild(el('p', 'desc', p.desc));
+  if(p.ship) i.appendChild(el('div', 'ship', p.ship));
+  i.appendChild(waBtn(p, 'אשמח לפרטים בוואטסאפ'));
+  panel.appendChild(i);
+  sheet.classList.add('open'); panel.scrollTop = 0;
+  if(location.hash !== '#' + id) history.replaceState(null, '', '#' + id);
+}
+function closeP(){ sheet.classList.remove('open'); if(/^#p\d+$/.test(location.hash)) history.replaceState(null, '', location.pathname + location.search); }
+sheet.addEventListener('click', function(e){ if(e.target === sheet) closeP(); });
+document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeP(); });
+
+var fab = document.getElementById('fab');
+fab.href = waLink('היי, ראיתי את הקטלוג ויש לי שאלה');
+fab.addEventListener('click', function(){ count(['click_general', 'clickday_' + today()]); });
+
+// search
+var q = document.getElementById('q'), empty = document.getElementById('empty');
+q.addEventListener('input', function(){
+  var v = q.value.trim().toLowerCase(), any = false;
+  document.querySelectorAll('section').forEach(function(sec){
+    var shown = 0;
+    sec.querySelectorAll('.card').forEach(function(c){ var ok = !v || c.dataset.q.indexOf(v) > -1; c.style.display = ok ? '' : 'none'; if(ok) shown++; });
+    sec.style.display = shown ? '' : 'none'; if(shown) any = true;
+  });
+  empty.style.display = any ? 'none' : 'block';
+});
+
+// highlight current category
+var links = nav.querySelectorAll('a');
+if('IntersectionObserver' in window){
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting) links.forEach(function(l){ var on = l.getAttribute('href') === '#' + e.target.id; l.classList.toggle('on', on); if(on) l.scrollIntoView({block:'nearest', inline:'center'}); }); });
+  }, {rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('section').forEach(function(s){ io.observe(s); });
+}
+
+// links with #c3 or #p17 work after the page is built
+var hash = location.hash.slice(1);
+if(/^p\d+$/.test(hash)) openP(hash);
+else if(/^c\d+$/.test(hash)){ var t = document.getElementById(hash); if(t) setTimeout(function(){ t.scrollIntoView(); }, 50); }
+
+// one visit per browser session
+try{
+  if(!sessionStorage.getItem('v')){
+    sessionStorage.setItem('v', '1');
+    var ids = ['visits', 'day_' + today()];
+    if(src) ids.push('src_' + src);
+    count(ids);
+  }
+}catch(e){}
+}
+</script>
+</body>
+</html>
