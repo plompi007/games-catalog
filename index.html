@@ -94,7 +94,7 @@ footer{text-align:center;color:var(--mut);font-size:.85rem;padding:20px 16px 10p
 // ===== settings =====
 var WA_NUMBER = '972546225021';
 var COUNTER = { projectId: 'games-catalog-75a8a', apiKey: 'AIzaSyAKnJUMRDCn15NqMkepFuBxlSqcp-bqg14' };
-var IMG = '';
+var IMG = 'img/';
 // which category to show first for visitors who came from a group link
 var SRC_FIRST = { g1:'c1', g2:'c1', g3:'c3', g8:'c3', g9:'c3', g10:'c3', g4:'c5', g5:'c5', g6:'c5', g7:'c5' };
 var HELLO = {
@@ -102,6 +102,9 @@ var HELLO = {
   c3: 'הגעתם מקבוצת הסנוקר והביליארד? שולחנות הסנוקר והביליארד מחכים לכם ראשונים.',
   c5: 'למשפחות: בתי העץ, שערי הכדורגל ועמודי הכדורסל מחכים לכם ראשונים.'
 };
+// full category order for some sources (accommodation places)
+var SRC_ORDER = { z:['c1','c4','c3','c5','c6','c2','c7'] };
+var SRC_HELLO = { z:'למתחמי אירוח וצימרים: שולחנות פינג פונג לחוץ, שולחנות כדורגל, ביליארד ומשחקי חצר שמשדרגים את החופשה של האורחים.' };
 // category order on the page
 var ORDER = ['c1','c3','c4','c5','c2','c6','c7'];
 // photo for each category tile (product id)
@@ -138,6 +141,7 @@ var hm = location.hash.match(/^#src-([a-z0-9]+)$/); if(hm && !src) src = hm[1];
 var first = SRC_FIRST[src];
 var order = ORDER.slice();
 if(first){ order.splice(order.indexOf(first), 1); order.unshift(first); var h = document.getElementById('hello'); h.textContent = HELLO[first]; h.style.display = 'block'; }
+if(SRC_ORDER[src]){ order = SRC_ORDER[src].slice(); var h2 = document.getElementById('hello'); h2.textContent = SRC_HELLO[src]; h2.style.display = 'block'; }
 var cats = order.map(function(id){ return DATA.filter(function(c){ return c.id === id; })[0]; }).filter(Boolean);
 
 // category tiles with a photo
